@@ -1,4 +1,4 @@
-# Fund 2 TMS Project Timeline
+# TMS Project Timeline
 
 Below is the Gantt chart for the treasury management system project.
 
