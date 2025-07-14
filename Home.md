@@ -1,4 +1,8 @@
-Welcome to the Fund-2-TMS-Project wiki!
+# Fund 2 TMS Project Timeline
+
+Below is the Gantt chart for the treasury management system project.
+
+```mermaid
 gantt
     title Fund 2 Treasury Management System Project Timeline
     dateFormat  YYYY-MM-DD
